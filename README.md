@@ -54,7 +54,7 @@ Investigated differences in bike usage between casual riders and annual members 
 
 - **Key areas:** Data cleaning, exploratory analysis, ride duration, usage patterns, and business recommendations.
 - **Tools:** R, Tableau, and Excel.
-- **Case study:** [View Case Study →](./Project-bikeshare/index.html)
+- **Case study:** [View Case Study →](https://touhu11.github.io/Project-Portfolio/Project-bikeshare/index.html)
 
 ### Project 02: Employee Attrition
 
@@ -62,14 +62,14 @@ This project uses machine learning models, such as Random Forest and AdaBoost, t
 
 - **Focus:** Practical analysis, clear communication, and actionable insights.
 - **Tools:** Python, Power BI, and Excel.
-- **Case study:** [View Case Study →](./Project-management/index.html)
+- **Case study:** [View Case Study →](https://touhu11.github.io/Project-Portfolio/Project-management/index.html)
 ### PROJECT 03: Healthcare--Heart Disease
 The project is to use machine learning models including the logistic regression and
 random forest to predict the risk of heart disease for an individual with a specific
 health record.
 - **Key areas:** Data Analysis, Model Selection, Data Presentation, and Documenation.
 - **Tools:** R
-- **Case Study:**[View Case Study →](./Project-Healthcare/index.html)
+- **Case Study:**[View Case Study →](https://touhu11.github.io/Project-Portfolio/Project-Healthcare/index.html)
 
 ---
 
@@ -79,7 +79,7 @@ health record.
 
 I am interested in opportunities to learn, collaborate, and apply data analytics to real-world problems.
 
-- **GitHub:** [Visit my GitHub profile](https://github.com/touhu11)
+- **GitHub:** [Visit my GitHub profile](https://touhu11.github.io/Project-Portfolio)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/touchhun/)
 - **Email:** [huntouch@yahoo.com](mailto:huntouch@yahoo.com)
 
